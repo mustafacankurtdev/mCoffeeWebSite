@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" name="input_one" class="text-id">
+    <button type="submit" class="btn">Gönder</button>
+    <div class="demo">
+
+    </div>
+
+    <script>
+        window.addEventListener("DOMContentLoaded", () => {
+            let inputScreen = document.querySelector(".text-id");
+            let demo = document.querySelector(".demo");
+            let button = document.querySelector(".btn");
+
+            button.addEventListener("click", () => {
+
+                // let inputValue = inputScreen.value;
+
+                // let div = document.createElement("div");
+
+                // div.textContent = inputValue;
+
+                // demo.appendChild(div);
+
+
+
+                let inpV = inputScreen.value;
+                let newDiv = document.createElement("div");
+                newDiv.textContent = inpV;
+                demo.appendChild(newDiv);
+
+                
+                console.log(localStorage.setItem("Kayit", inpV));
+
+                
+                console.log(localStorage.getItem(inpV));
+
+
+                let jobs = ["asdasd","dadsd"];
+
+                const isler = JSON.stringify(jobs);
+
+                localStorage.setItem("Yapilacaklar", isler);
+
+              
+
+
+            });
+        });
+
+
+    </script>
+</body>
+
+</html>
