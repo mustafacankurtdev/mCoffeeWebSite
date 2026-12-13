@@ -11,6 +11,7 @@
 
 .active-1 {
     filter: drop-shadow(5px 5px 15px yellow);
+    border-bottom: 1px solid #fff;
 }
 
 .bannerStyle {

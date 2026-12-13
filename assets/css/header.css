@@ -1,15 +1,17 @@
 .header-sec-1 {
     width: 100%;
     height: 100%;
-    background-color: #000;
+    background-color: rgb(46, 41, 41);
+    filter: drop-shadow(5px 7px 115px rgb(148, 134, 134));
 }
 
 .header-sec-1 .containerHead {
     width: auto;
-    height: 14vh;
+    height: 11vh;
 
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
+    /* border-bottom: 1px solid #fff; */
 }
 
 
@@ -40,11 +42,13 @@
     font-weight: 400;
     font-style: normal;
     font-size: 17px;
-    transition: transform 0.3s ease-in-out;
+    transition: filter 0.3s ease-in-out, border-bottom 2s ease-in-out;
+    padding: 11px;
 }
 
 .header-sec-1 .containerHead .row-list ul li a:hover {
     filter: drop-shadow(5px 5px 15px yellow);
+    border-bottom: 1px solid #fff;
 }
 
 .header-sec-1 .containerHead .row-translate img {

@@ -11,6 +11,7 @@ window.addEventListener("DOMContentLoaded", () => {
     let intervalEnSpeed = 1000;
     let intervalİdx = 0;
 
+    // c# Kullanılacak(async/await)
     let translateEn = ["Product", "Our Products"];
     let translateTr = ["Ürünler", "Ürünlerimiz"];
 
@@ -88,6 +89,11 @@ window.addEventListener("DOMContentLoaded", () => {
             hour:"2-digit",
             minute:"2-digit"
         });
+        if(nowDate.getMinutes == 12){
+            window.console.log(
+                "12 Dakika Oldu!"
+            );
+        }
         // if(nowDate.getTime == 12){
         //     window.alert("12 Oldu");
         // }
